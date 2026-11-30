@@ -37,10 +37,8 @@
             wget
             libreoffice-qt
             hunspell
-            hunspellDicts.pl_PL 
+            hunspellDicts.pl_PL
             spotify
-            openmw
-            kdePackages.kate
             telegram-desktop
             discord-ptb
             distrobox
