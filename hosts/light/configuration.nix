@@ -30,9 +30,9 @@
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
 
 
-  nixpkgs.config.permittedInsecurePackages = [
-    "electron-41.10.7"
-  ];
+  # nixpkgs.config.permittedInsecurePackages = [
+  #   "electron-41.10.7"
+  # ];
 
 
   time.timeZone = "Europe/Warsaw";
