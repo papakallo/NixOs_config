@@ -59,6 +59,12 @@
     wlr.enable = true;
   };
 
+  # udev rules for the ESP32 development
+  services.udev.packages = with pkgs; [
+    platformio-core.udev
+    openocd
+  ];
+
   users.users.papakallo = {
     isNormalUser = true;
     description = "papakallo";
