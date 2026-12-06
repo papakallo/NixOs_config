@@ -23,6 +23,7 @@
         self.homeModules.mako
         self.homeModules.freetube
         self.homeModules.prismlauncher
+        self.homeModules.discord
   ];
 
 
@@ -40,7 +41,6 @@
             hunspellDicts.pl_PL
             spotify
             telegram-desktop
-            discord-ptb
             distrobox
             feh
             kicad
