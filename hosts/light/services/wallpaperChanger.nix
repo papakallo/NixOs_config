@@ -8,7 +8,7 @@
             wantedBy = [ "sway-session.target" ];
 
             # service needs access to sway and bash
-            path = [ pkgs.sway pkgs.bash pkgs.coreutils ];
+            path = [ pkgs.sway pkgs.bash pkgs.zsh pkgs.coreutils ];
             serviceConfig = {
                 Type = "exec";
                 ExecStart = ''/home/papakallo/projects/NixOs_config/hosts/light/services/change_wallpaper.sh'';
