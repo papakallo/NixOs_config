@@ -39,7 +39,6 @@
             libreoffice-qt
             hunspell
             hunspellDicts.pl_PL
-            spotify
             telegram-desktop
             distrobox
             feh
